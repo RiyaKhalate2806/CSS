@@ -1,0 +1,33 @@
+p{
+    background-color: #a52a2a;
+    text-align: center;
+    color: red;
+    line-height: 30px;
+}
+a{
+    color: #008000;
+    text-decoration: none;
+}
+button{
+    background-color: white;
+    color: blueviolet;
+}
+.word{
+    text-decoration: underline;
+}
+/* span{
+      text-decoration: underline;
+} */
+textarea{
+    color: #000000;
+}
+h1{
+    text-align: center;
+}
+h3{
+    text-align: center;
+    color: black;
+}
+h4{
+    text-align: center;
+}
