@@ -1,0 +1,23 @@
+h1{
+    text-align: center;
+    text-decoration : wave papayawhip underline;
+    letter-spacing:10px;
+    font-family: avant garde, didot, sans-serif;
+}
+h2{
+    text-align: left;
+    text-decoration : pink overline;
+    font-size: 36px;
+    font-family: Impact;
+}
+p{
+    text-align:justify;
+    font-size:100;
+    line-height: 15px;
+}
+h3{
+    text-decoration:double blue line-through;
+}
+a{
+    text-decoration: none;
+}
